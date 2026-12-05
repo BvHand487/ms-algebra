@@ -1,3 +1,8 @@
+main.py
+
+.pytest_cache/
+.coverage
+
 # Python-generated files
 __pycache__/
 *.py[oc]
@@ -5,7 +10,6 @@ build/
 dist/
 wheels/
 *.egg-info
-main.py
 
 # Virtual environments
 .venv
