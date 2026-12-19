@@ -1,7 +1,7 @@
 import pytest
 
 import msalg
-from msalg.math import AlgebraError
+from msalg.core import AlgebraError
 
 
 @pytest.fixture

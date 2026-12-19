@@ -11,7 +11,7 @@ from fractions import Fraction
 import pytest
 
 import msalg
-from msalg.math import Number
+from msalg.core import Number
 
 
 # Creates an algebra with 2 signs over an ordered field (tests for float & Fraction)
