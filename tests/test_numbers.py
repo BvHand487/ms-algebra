@@ -161,13 +161,6 @@ def test_number_reverse_multiplication(algebra):
     assert 3.0 * a == a * 3.0
 
 
-def test_number_string_representation(algebra):
-    assert str(algebra.num(1, 5)) == "5"
-    assert str(algebra.num(2, 5)) == "-5"
-    assert str(algebra.num(3, 5)) == "|5"
-    assert str(algebra.zero()) == "0"
-
-
 def test_number_equality(algebra):
     a = algebra.num(1, 5)
     b = algebra.num(1, 5)

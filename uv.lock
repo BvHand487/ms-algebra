@@ -399,18 +399,23 @@ name = "msalg"
 version = "0.1.0"
 source = { editable = "." }
 
+[package.optional-dependencies]
+plot = [
+    { name = "matplotlib" },
+]
+
 [package.dev-dependencies]
 dev = [
-    { name = "matplotlib" },
     { name = "pytest" },
     { name = "pytest-cov" },
 ]
 
 [package.metadata]
+requires-dist = [{ name = "matplotlib", marker = "extra == 'plot'", specifier = ">=3.11.2" }]
+provides-extras = ["plot"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
 ]
